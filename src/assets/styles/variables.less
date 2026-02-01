@@ -1,0 +1,168 @@
+// ==================== 海纳研习看板系统 - 全局样式变量 ====================
+
+// ==================== 色彩系统 ====================
+// 主色
+@primary-color: #1890ff;
+@primary-color-hover: #40a9ff;
+@primary-color-active: #096dd9;
+@primary-color-light: #e6f7ff;
+
+// 辅助色
+@success-color: #52c41a;
+@warning-color: #faad14;
+@error-color: #ff4d4f;
+@info-color: #1890ff;
+
+// 颜色别名（兼容不同命名风格）
+@color-primary: @primary-color;
+@color-success: @success-color;
+@color-warning: @warning-color;
+@color-danger: @error-color;
+@color-error: @error-color;
+@color-info: @info-color;
+
+// 中性色
+@text-color: rgba(0, 0, 0, 0.85);
+@text-color-secondary: rgba(0, 0, 0, 0.65);
+@text-color-tertiary: rgba(0, 0, 0, 0.45);
+@text-color-disabled: rgba(0, 0, 0, 0.25);
+@border-color: #d9d9d9;
+@border-color-light: #f0f0f0;
+@background-color: #f0f2f5;
+@background-color-light: #fafafa;
+@component-background: #ffffff;
+
+// 文本颜色别名
+@color-text: @text-color;
+@color-text-secondary: @text-color-secondary;
+@color-text-tertiary: @text-color-tertiary;
+@color-text-disabled: @text-color-disabled;
+
+// 背景色别名
+@color-bg: @background-color;
+@color-bg-secondary: @background-color-light;
+@color-bg-tertiary: #f5f5f5;
+@color-bg-dark: #001529;
+@color-bg-container: @component-background;
+
+// 边框颜色别名
+@color-border: @border-color;
+@color-border-light: @border-color-light;
+
+// 学校等级色
+@grade-a-color: #52c41a;
+@grade-a-bg: #f6ffed;
+@grade-a-border: #b7eb8f;
+@grade-b-color: #1890ff;
+@grade-b-bg: #e6f7ff;
+@grade-b-border: #91d5ff;
+@grade-c-color: #faad14;
+@grade-c-bg: #fffbe6;
+@grade-c-border: #ffe58f;
+@grade-d-color: #ff4d4f;
+@grade-d-bg: #fff2f0;
+@grade-d-border: #ffa39e;
+
+// 趋势色
+@trend-up-color: #52c41a;
+@trend-down-color: #ff4d4f;
+@trend-flat-color: #8c8c8c;
+
+// 热力图色板
+@heatmap-excellent: #1a9850;
+@heatmap-good: #91cf60;
+@heatmap-normal: #fee08b;
+@heatmap-warning: #d73027;
+
+// 图表配色
+@chart-color-1: #1890ff;
+@chart-color-2: #52c41a;
+@chart-color-3: #faad14;
+@chart-color-4: #ff4d4f;
+@chart-color-5: #722ed1;
+@chart-color-6: #13c2c2;
+@chart-color-7: #eb2f96;
+@chart-color-8: #fa8c16;
+
+// ==================== 字体系统 ====================
+@font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+  'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+  'Noto Color Emoji';
+@font-family-code: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+@font-family-number: 'DIN Alternate', 'Roboto Mono', @font-family-code;
+
+@font-size-xs: 10px;
+@font-size-sm: 12px;
+@font-size-base: 14px;
+@font-size-lg: 16px;
+@font-size-xl: 20px;
+@font-size-xxl: 24px;
+@font-size-xxxl: 30px;
+@font-size-display: 36px;
+
+@line-height-base: 1.5715;
+@line-height-lg: 1.6;
+
+// 标题字号
+@heading-1-size: 38px;
+@heading-2-size: 30px;
+@heading-3-size: 24px;
+@heading-4-size: 20px;
+@heading-5-size: 16px;
+
+// ==================== 间距系统 ====================
+@spacing-xs: 4px;
+@spacing-sm: 8px;
+@spacing-md: 16px;
+@spacing-lg: 24px;
+@spacing-xl: 32px;
+@spacing-xxl: 48px;
+
+// ==================== 圆角 ====================
+@border-radius-xs: 2px;
+@border-radius-sm: 4px;
+@border-radius-base: 6px;
+@border-radius-lg: 8px;
+@border-radius-xl: 12px;
+
+// 圆角别名
+@radius-xs: @border-radius-xs;
+@radius-sm: @border-radius-sm;
+@radius-base: @border-radius-base;
+@radius-lg: @border-radius-lg;
+@radius-xl: @border-radius-xl;
+
+// ==================== 阴影 ====================
+@shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.03), 0 1px 6px -1px rgba(0, 0, 0, 0.02),
+  0 2px 4px 0 rgba(0, 0, 0, 0.02);
+@shadow-base: 0 2px 8px rgba(0, 0, 0, 0.08);
+@shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+@shadow-lg: 0 6px 16px rgba(0, 0, 0, 0.12);
+@shadow-xl: 0 12px 24px rgba(0, 0, 0, 0.15);
+
+// ==================== 布局 ====================
+@header-height: 64px;
+@sider-width: 240px;
+@sider-collapsed-width: 80px;
+@content-padding: 24px;
+
+// ==================== 动画 ====================
+@transition-duration: 0.3s;
+@transition-timing: cubic-bezier(0.645, 0.045, 0.355, 1);
+
+// ==================== 断点 ====================
+@screen-xs: 480px;
+@screen-sm: 576px;
+@screen-md: 768px;
+@screen-lg: 992px;
+@screen-xl: 1200px;
+@screen-xxl: 1600px;
+
+// ==================== Z-Index ====================
+@z-index-dropdown: 1050;
+@z-index-sticky: 1020;
+@z-index-fixed: 1030;
+@z-index-modal-backdrop: 1040;
+@z-index-modal: 1050;
+@z-index-popover: 1060;
+@z-index-tooltip: 1070;
